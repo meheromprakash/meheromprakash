@@ -19,7 +19,7 @@
 Final-year B.Tech Computer Science student at Parul University. I build full-stack web apps, AI-integrated products and automation workflows, and I ship them live.
 
 - 🏆 3× national hackathon winner (₹1.75L+ in prizes), Indian patent application filed for EduCatch
-- 🔍 Looking for a **software engineering or APM internship**, remote or on-site, comfortable with US/EU timezone overlap
+- 🔍 Looking for a **software engineering internship**, remote or on-site, comfortable with US/EU timezone overlap
 - 🛠️ Freelance: built 6+ client websites, an LLM-powered plant-disease app, n8n lead-gen workflows and a cold-email automation system
 - 🌱 Currently going deeper on system design and scalable backend architecture
 - 💬 Ask me about LLM APIs, n8n automation, WhatsApp bots or MERN builds
@@ -48,11 +48,11 @@ Final-year B.Tech Computer Science student at Parul University. I build full-sta
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **EduCatch** | Real-time webcam hand-gesture learning platform, 94%+ classification accuracy. 3× national hackathon winner, patent application filed | React, MediaPipe, OpenCV, Python | [Featured by Parul University](https://www.paruluniversity.ac.in/news-and-awards/from-hackathon-idea-to-national-recognition-how-parul-university-students-built-an-ai-powered-motion-based-learning-app/) |
-| **Padosi** | Hyperlocal neighborhood platform: verified residents, real-time chat, local marketplace, push notifications | Next.js, Node.js, MongoDB, Socket.io | [Live](https://padosi.omprakashmeher.in) |
-| **Linkora** | URL shortener and link-in-bio platform with QR codes, themed profiles and privacy-focused click analytics (HMAC-SHA256 IP hashing) | React, TypeScript, Express, MongoDB | [Repo](https://github.com/meheromprakash/Linkora) |
+| **EduCatch** | Real-time webcam hand-gesture learning platform, 94%+ classification accuracy. 3× national hackathon winner, patent application filed | React, MediaPipe, OpenCV, Python | [Featured by Parul University](https://www.paruluniversity.ac.in/news-and-awards/from-hackathon-idea-to-national-recognition-how-parul-university-students-built-an-ai-powered-motion-based-learning-app/) · Code private (patent application) |
+| **Padosi** | Hyperlocal neighborhood platform: verified residents, chat, local marketplace, push notifications | Next.js, Node.js, MongoDB, Socket.io | [Live](https://padosi.omprakashmeher.in) |
+| **Linkora** | URL shortener and link-in-bio platform with QR codes, themed profiles and privacy-focused click analytics (HMAC-SHA256 IP hashing) | React, TypeScript, Express, MongoDB | [Live](https://linkora-frontend.netlify.app/) · [Repo](https://github.com/meheromprakash/Linkora) |
 | **BuildWise-AI** | AI workspace that guides a project from idea to plan to build to review | TypeScript | [Live](https://buildwise-ai.omprakashmeher.in) · [Repo](https://github.com/meheromprakash/BuildWise-AI) |
-| **Bus Tracker** | Real-time bus tracking app deployed for a municipal pilot | Flask, PostgreSQL, Redis, WebSocket | [Repo](https://github.com/meheromprakash/bus-tracker) |
+| **Bus Tracker** | Real-time bus tracking prototype (not deployed) | Flask, PostgreSQL, Redis, WebSocket | [Repo](https://github.com/meheromprakash/bus-tracker) |
 
 ---
 
