@@ -62,7 +62,7 @@ Final-year B.Tech Computer Science student at Parul University. I build full-sta
 - **Lead generation (n8n + Apify):** scrapes and collects business leads for clients into structured sheets
 - **AI Plant Doctor:** upload a leaf photo, get the disease, cause and remedy in English or Gujarati (vision LLM via OpenRouter, client project)
 - **WhatsApp Business API bot** for client communication and lead qualification
-- **Client websites:** [sahkargreenventure.in](https://sahkargreenventure.in) · [dcinfrabuild.com](https://dcinfrabuild.com) · [skylinedigitallabs.in](https://skylinedigitallabs.in) · [csyashah.in](https://csyashah.in)
+- **Client websites:** [sahkargreenventure.in](https://sahkargreenventure.in) · [dcinfrabuild.com](https://dcinfrabuild.com) · [skylinedigitallabs.in](https://skylinedigitallabs.in) · [csyashah.in](https://csyashah.in) · [solvantra.global](https://solvantra.global)
 
 ---
 
